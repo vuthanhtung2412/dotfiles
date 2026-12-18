@@ -1,6 +1,10 @@
 [delta]
+    features = lazygit-moved
     side-by-side = false
     line-numbers = true
     syntax-highlighting = always
     minus-style = syntax "#3d1f1f"
     plus-style = syntax "#1f3d1f"
+
+[delta "lazygit-moved"]
+    map-styles = bold purple => bold syntax "#463460", bold magenta => bold syntax "#463460", bold brightmagenta => bold syntax "#463460", bold cyan => bold syntax "#2a5f70", bold brightcyan => bold syntax "#2a5f70", bold blue => bold syntax "#4f5fc4", bold brightblue => bold syntax "#4f5fc4", bold yellow => bold syntax "#8a7340", bold brightyellow => bold syntax "#8a7340"

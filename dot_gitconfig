@@ -24,6 +24,9 @@
     mnemonicPrefix = true
     renames = true
 
+[include]
+    path = ~/.config/git/delta.gitconfig
+
 [push]
     default = simple
     autoSetupRemote = true
@@ -54,12 +57,6 @@
 
 [interactive]
     diffFilter = delta --color-only
-
-[delta]
-    features = side-by-side line-numbers syntax-highlighting
-    side-by-side = true
-    line-numbers = true
-    syntax-highlighting = always
 
 [merge]
     conflictstyle = zdiff3  # Keeping your preference
